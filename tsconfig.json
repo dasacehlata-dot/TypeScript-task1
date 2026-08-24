@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "target": "ES5",
+        "module": "commonjs",
+        "rootDir": "./src",
+        "outDir": "./dist",
+        "removeComments": true,
+        "sourceMap": false,
+        "strict": true
+    },
+    "include": [
+        "src"
+    ]
+}
